@@ -3,7 +3,7 @@ import axios from 'axios';
 import TopBar from './components/TopBar';
 import CuratedInsight from './components/CuratedInsight';
 import SearchBar from './components/SearchBar';
-import ImageGrid from './components/Imagegrid';
+import ImageGrid from './components/ImageGrid';
 import CuratedCollections from './components/CuratedCollections';
 import Pagination from './components/Pagination';
 
